@@ -1,0 +1,9 @@
+{
+  "name": "SafeNeighbor v1.0",
+  "description": "A comprehensive, stoic-inspired civic tool designed to empower residents with knowledge of their constitutional rights during ICE encounters. Features emergency scripts, de-escalation breathing guides, state-specific recording laws, and community reporting tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}

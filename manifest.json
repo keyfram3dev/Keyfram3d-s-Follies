@@ -1,0 +1,21 @@
+{
+  "name": "SafeNeighbor",
+  "short_name": "SafeNeighbor",
+  "description": "Civic tool for constitutional rights during encounters.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1066/1066371.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1066/1066371.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
